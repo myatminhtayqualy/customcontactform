@@ -1,0 +1,13 @@
+/config/config.php
+
+# ignore common runtime files and folders
+/vendor/
+/uploads/
+.env
+public-backup.zip
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+/.idea/
